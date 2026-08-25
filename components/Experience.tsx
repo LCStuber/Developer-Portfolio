@@ -10,16 +10,40 @@ const Experience = () => {
         EXPLORE NOW
       </p>
 
-      {/* LinkedIn Experience */}
+      {/* LinkedIn - Current Role */}
+      <div className="container mx-auto 2xl mt-5">
+        <div className="flex flex-row justify-between pt-5">
+          <p className="text-gray-300">
+            <span className="font-semibold">LinkedIn /</span> Analyst - Demand Gen Operations
+          </p>
+          <p className="text-gray-300">Sep 2025 - Present, São Paulo</p>
+        </div>
+        <p className="text-gray-300 pt-5">
+          Works on data-driven operations, process automation, reporting, and AI-enabled workflows that improve scale, reliability, and decision-making across global teams.
+        </p>
+        <div className="flex-col flex sm:flex-row">
+          <div className="bg-transparent mt-5 mr-2 cursor-pointer rounded-3xl text-white py-2 px-5 border border-[#2E2E2E] w-max">
+            Data Analysis
+          </div>
+          <div className="bg-transparent mt-5 mr-2 cursor-pointer rounded-3xl text-white py-2 px-5 border border-[#2E2E2E] w-max">
+            Process Automation
+          </div>
+          <div className="bg-transparent mt-5 cursor-pointer rounded-3xl text-white py-2 px-5 border border-[#2E2E2E] w-max">
+            AI Enablement
+          </div>
+        </div>
+      </div>
+
+      {/* LinkedIn - Internship */}
       <div className="container mx-auto 2xl mt-5">
         <div className="flex flex-row justify-between pt-5">
           <p className="text-gray-300">
             <span className="font-semibold">LinkedIn /</span> Central Operations Intern
           </p>
-          <p className="text-gray-300">Oct 2024 - Present, São Paulo</p>
+          <p className="text-gray-300">Oct 2024 - Sep 2025, São Paulo</p>
         </div>
         <p className="text-gray-300 pt-5">
-          Participates in global projects focused on enhancing operations, automating processes, and conducting data analysis. Responsible for data cleaning, transformation, and presenting results through interactive dashboards and management reports.
+          Participated in global projects focused on enhancing operations, automating processes, and conducting data analysis, including data transformation, dashboards, and management reporting.
         </p>
         <div className="flex-col flex sm:flex-row">
           <div className="bg-transparent mt-5 mr-2 cursor-pointer rounded-3xl text-white py-2 px-5 border border-[#2E2E2E] w-max">
