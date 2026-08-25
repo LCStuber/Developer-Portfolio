@@ -11,18 +11,20 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.lcstuber.net/"),
   title: "Leonardo Cazotto Stuber | Portfolio",
   description:
-    "Hi, I'm a Computer Science student at IMT (Instituto Mauá de Tecnologia), and this is my portfolio website!",
+    "Portfolio of Leonardo Cazotto Stuber, a Computer Science graduate working across data, automation, AI, and operations at LinkedIn.",
   keywords: [
     "LCStuber",
     "Computer Science",
     "Portfolio",
-    "Computer Science Student",
+    "Data Analysis",
+    "Automation",
+    "Artificial Intelligence",
     "Leonardo Cazotto Stuber",
   ],
   openGraph: {
     title: "Leonardo Cazotto Stuber | Portfolio",
     description:
-      "Hi, I'm a Computer Science student at IMT (Instituto Mauá de Tecnologia), and this is my portfolio website!",
+      "Computer Science graduate working across data, automation, AI, and operations at LinkedIn.",
     images: ["/OpenGraph.png"],
   },
   other: {
